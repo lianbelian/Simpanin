@@ -1,0 +1,14 @@
+{
+  "name": "Simpanin — Personal Digital Vault",
+  "short_name": "Simpanin",
+  "description": "Your Personal Digital Vault. Simpan link, file, catatan, dan rahasia secara lokal dan offline.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0e1117",
+  "theme_color": "#121722",
+  "orientation": "any",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

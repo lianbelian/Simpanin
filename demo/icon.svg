@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="48" y1="32" x2="464" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E2330"/>
+      <stop offset="100%" stop-color="#0D1017"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="120" y1="110" x2="392" y2="402" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF7A3D"/>
+      <stop offset="55%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#C2410C"/>
+    </linearGradient>
+    <linearGradient id="innerShine" x1="160" y1="130" x2="350" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="100%" stop-color="#FED7AA" stop-opacity="0.92"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer rounded squircle -->
+  <rect x="20" y="20" width="472" height="472" rx="116" fill="url(#bgGrad)"/>
+  <rect x="22" y="22" width="468" height="468" rx="114" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="4"/>
+
+  <!-- Vault Shield / Octagonal Safe Frame -->
+  <path d="M256 76L396 132V256C396 346 334 406 256 436C178 406 116 346 116 256V132L256 76Z" fill="url(#accentGrad)"/>
+  <path d="M256 76L396 132V256C396 346 334 406 256 436C178 406 116 346 116 256V132L256 76Z" stroke="#FFEDD5" stroke-opacity="0.35" stroke-width="5"/>
+
+  <!-- Inner Vault Door Recess -->
+  <path d="M256 108L364 151V254C364 325 316 373 256 398C196 373 148 325 148 254V151L256 108Z" fill="#13161F" fill-opacity="0.28"/>
+
+  <!-- Stylized Geometric 'S' + Keyhole Vault Ribbon -->
+  <path d="M298 184C298 168 282 158 256 158C226 158 206 173 206 196C206 220 226 231 256 240C286 249 306 260 306 286C306 312 284 328 254 328C226 328 208 317 204 299" stroke="url(#innerShine)" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Vault Lock Pin -->
+  <circle cx="256" cy="242" r="13" fill="#13161F"/>
+  <circle cx="256" cy="242" r="6" fill="#FFEDD5"/>
+</svg>
